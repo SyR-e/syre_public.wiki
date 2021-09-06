@@ -1,8 +1,8 @@
 ## Installation instructions
 Under the Code tab of the syre_public page, download the zip file using "Code\Download zip" and extract it into a local folder (e.g. C:\Syre).
 Open Matlab (R2016a or later) and make the SyR-e path the current folder of Matlab (e.g. type cd C:\Syre)
-* Run the GUI_Syre.mlapp for launching the motor design GUI.
-* Run the GUI_Syre_MMM.mlapp for launching the motor model manipulation GUI.
+* Run the [GUI_Syre.mlapp](https://github.com/SyR-e/syre_public/blob/main/GUI_Syre.mlapp) for launching the motor design GUI.
+* Run the [GUI_Syre_MMM.mlapp](https://github.com/SyR-e/syre_public/blob/main/GUI_Syre_MMM.mlapp) for launching the motor model manipulation GUI.
 
 The default motor demo is mot01.
 Other examples are in the subfolder \motorExamples.<br>
