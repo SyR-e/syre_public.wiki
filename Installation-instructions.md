@@ -9,7 +9,7 @@ Other examples are in the subfolder \motorExamples.<br>
 From each GUI, use the _Load_ button to load one of the existing cases. 
 
 ## Supporting documentation
-The \Readme subfolder contains the accompanying documentation of SyR-e.
+The [\Readme](https://github.com/SyR-e/syre_public/tree/main/Readme) subfolder contains the accompanying documentation of SyR-e.
 * SyR-e_user_manual_wip.docx advices about the design GUI GUI_Syre
 * MMM quickstart guide.docx advices about the model manipulation GUI GUI_Syre_MMM
-* the folder Readme\Documentation contains further documentation on specific aspects
+* the folder [Documentation](https://github.com/SyR-e/syre_public/tree/main/Readme/Documentation) contains further documentation on specific aspects
