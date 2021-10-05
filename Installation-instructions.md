@@ -4,12 +4,12 @@ Open Matlab (R2016a or later) and make the SyR-e path the current folder of Matl
 * Run the [GUI_Syre.mlapp](https://github.com/SyR-e/syre_public/blob/main/GUI_Syre.mlapp) for launching the motor design GUI.
 * Run the [GUI_Syre_MMM.mlapp](https://github.com/SyR-e/syre_public/blob/main/GUI_Syre_MMM.mlapp) for launching the motor model manipulation GUI.
 
-The default motor demo is mot01.
+The default motor demo is mot_01.
 Other examples are in the subfolder [\motorExamples](https://github.com/SyR-e/syre_public/tree/main/motorExamples)
 From each GUI, use the _Load_ button to load one of the existing cases. 
 
 ## Supporting documentation
 The [\Readme](https://github.com/SyR-e/syre_public/tree/main/Readme) subfolder contains the accompanying documentation of SyR-e.
-* SyR-e_user_manual_wip.docx advices about the design GUI GUI_Syre
-* MMM quickstart guide.docx advices about the model manipulation GUI GUI_Syre_MMM
+* [User Manual](https://github.com/SyR-e/syre_public/blob/main/Readme/syreManual.pdf) for all the SyR-e features
+* A list of the main [papers](https://github.com/SyR-e/syre_public/blob/main/Readme/syreReferences.pdf) published during SyR-e development
 * the folder [Documentation](https://github.com/SyR-e/syre_public/tree/main/Readme/Documentation) contains further documentation on specific aspects
