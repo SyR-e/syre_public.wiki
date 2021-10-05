@@ -8,5 +8,7 @@ For all the motor types, rapid finite element analysis (FEA) output evaluation a
 
 SyR-e is available for download on [Sourceforge](http://sourceforge.net/projects/syr-e/) and  [GitHub](https://github.com/SyR-e). It runs in Matlab 2016b and later versions or Octave. The [Octave distribution of UPM](https://mat.caminos.upm.es/octave/) (Politechnic University of Madrid) is the one tested. 
 
-The installation of the magnetic FEA client [FEMM](http://femm.info) is a mandatory prerequisite. The recommended FEMM version is 4.2, updated on April, 21 2019  or later. 
+The installation of the magnetic FEA client [FEMM](http://femm.info) is a mandatory prerequisite. The recommended FEMM version is 4.2, updated on April, 21 2019  or later.
+
+Further information on SyR-e and its operation can be found in the [user manual](https://github.com/SyR-e/syre_public/blob/main/Readme/syreManual.pdf), included in the main repository.
 
