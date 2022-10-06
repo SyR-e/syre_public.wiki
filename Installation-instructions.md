@@ -12,4 +12,6 @@ From each GUI, use the _Load_ button to load one of the existing cases.
 The [\Readme](https://github.com/SyR-e/syre_public/tree/main/Readme) subfolder contains the accompanying documentation of SyR-e.
 * [User Manual](https://github.com/SyR-e/syre_public/blob/main/Readme/syreManual.pdf) for installation and use of SyR-e
 * A list of the [papers](https://github.com/SyR-e/syre_public/blob/main/Readme/syreReferences.pdf) published during SyR-e development
+* The tutorial  .. presented at ICEM 2022 in Valencia
+* The presentation ... given at the PLECS Conference 2022 in Zurich
 * the folder [Documentation](https://github.com/SyR-e/syre_public/tree/main/Readme/Documentation) contains further documentation on specific aspects
