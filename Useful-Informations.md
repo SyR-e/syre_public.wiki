@@ -6,7 +6,7 @@ Open Matlab (R2019a or later) and make the SyR-e path the current folder of Matl
 
 The default motor demo is syreDefaultMotor.fem. 
 Other examples are in the subfolder [\motorExamples](https://github.com/SyR-e/syre_public/tree/main/motorExamples)
-From each GUI, use the _Load_ button to load one of the existing cases. 
+Use the _Load_ button of the GUIs to load one of the existing cases. 
 
 ## Supporting documentation
 The [\Readme](https://github.com/SyR-e/syre_public/tree/main/Readme) subfolder contains the accompanying documentation of SyR-e.
